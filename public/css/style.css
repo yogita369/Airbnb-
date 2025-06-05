@@ -1,0 +1,240 @@
+
+
+html ,body{
+    height: 100%; /* Ensures full viewport height */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+
+}
+main {
+    flex: 1;   }
+
+#log{
+    color:#fe424d;
+    font-size: 2rem;
+}
+
+.navbar{
+    height:5rem;
+    background-color: white;
+}
+.nav-link{
+    color: #222222 !important;
+}
+
+/* footer */
+.f-info {
+    width: 100%;
+    text-align: center;
+    height: 8rem;
+    background-color: rgb(158, 157, 157);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    position: relative; 
+    margin-top: auto;  /* pushes footer to the bottom */
+} 
+
+.f-info-links, .f-info-social, .f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-social i {
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+    color: #222222;
+}
+
+
+/* //cards */
+.listing-card{
+    width:16rem;
+    border:none !important;
+    margin-bottom:2rem ;
+    /* margin-left:0.6rem ; */
+
+}
+.card-img-top{
+    border-radius:1rem;
+    width:100% !important;
+    height:13rem;
+    object-fit:cover !important; 
+}
+
+.listinglink{
+    text-decoration: none;
+}
+.card-body{
+    padding:0!important;
+    margin-left: 10px;
+    margin-right: 10px;
+    white-space: nowrap;      /* Prevents text from wrapping */
+    overflow: hidden;         /* Hides overflow text */
+    text-overflow: ellipsis;  /* Replaces overflow text with "..." */
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}  
+
+/* button */
+.add-btn{
+    background-color: #fe424d !important;
+    color: white !important;
+    border: none;
+}
+
+.edit-btn{
+    background-color: #fe424d !important;
+    color: white !important;
+    border:#fe424d ;
+}
+
+.show-img{
+    width:50vw !important;
+    height:40vh;
+
+}
+.btns{
+    display: flex;
+    border: none;
+
+}
+.detail-body{
+width:50vw;
+}
+.edit{
+    background-color: #fe424d;
+    text-decoration: none ! important;
+}
+.review-bd{
+    width:auto !important;
+    
+}
+.preview{
+    width:50vw;
+    height:40vh;
+    background-color: #fe424d;
+    object-fit: cover;
+}
+
+#map{
+    width: 100px;
+    height: 100px;
+}
+
+/*toggle button*/
+.tax-info{
+    display:none;
+}
+
+.tax-toggle{
+    border:1px solid black;
+    border-radius: 1rem;
+    height:3.5rem;
+    padding:1rem;
+    white-space: nowrap;      /* Prevents text from wrapping */
+  overflow: hidden;         /* Hides overflow text */
+    text-overflow: ellipsis;
+    margin-left:1rem;
+    display: flex;
+}
+
+/* index page filter */
+
+.page-item{
+    text-align: center;
+    margin-right:2rem;
+    margin-top: 1rem;
+    opacity:0.7;
+
+    p{
+        font-size: 0.8rem;
+    } 
+}
+.page-item:hover{
+    opacity:1;
+    cursor: pointer;
+}
+
+
+/* flow */
+#filters{
+    /* background-color: brown; */
+    display: flex;
+    align-items:center;
+    text-align: center;
+    gap:5px
+}
+.flow{
+    
+    width:80vw;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;  /* Enables horizontal scrolling */
+    white-space: nowrap;
+    /* Adjust spacing between icons */
+    scroll-snap-type: x mandatory;
+    cursor: pointer;
+    
+}
+.flow::-webkit-scrollbar {
+display: none; /* Hides the scrollbar (optional) */
+}
+.tax{
+    width:20vw;
+}
+.filter{
+    height:80px;
+    width:100px;
+    opacity:0.6; 
+    padding:10px;
+    margin:5px;
+    align-items: center;
+    p{
+        /* padding: 0px 5px 0px 10px; */
+        text-wrap: wrap;
+        text-align: center;
+    }
+}
+.filter:hover{
+    opacity:1;
+}
+.filter i{
+        justify-content:center ;
+        margin: 10px 0px 0px 15px;
+        align-items:center;
+}
+/* slidder*/
+.scroll-btn{
+    border:none;
+    background-color:white;
+    border-radius: 50%;
+    
+    font-weight: 100;
+    font-size:30px;
+    i{
+        color: rgba(28, 27, 27, 0.762);
+        
+    }
+    }
+    .scroll-btn:hover{
+        color: rgb(0, 0, 0);
+    }
+
+    

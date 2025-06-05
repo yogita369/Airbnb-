@@ -1,0 +1,103 @@
+<% layout("/layout/boiler")%>
+<style>
+    .filter-option {
+        padding:5px 10px 0px 10px;
+        border: 2px solid #828282;
+        border-radius: 8px;
+        cursor: pointer;
+        text-align: center;
+        margin: 5px;
+        transition: all 0.3s ease-in-out;
+    }
+    .filter-option.selected {
+        background-color: #fe424d;
+        color: white;
+        border-color: #fe424d;
+    }
+    .option{
+        display:flex;
+        
+    }
+</style>
+
+<div class="row">
+
+    <div class="col-8 offset-2">
+    <br>
+    <br>
+        <h3> Create a new list</h3>
+        <form method="POST" 
+        action="/listings"
+        class="needs-validation"
+        novalidate
+        enctype="multipart/form-data"
+        
+        >
+    <br>
+            <div class="mb-3" >
+            <label for="title"
+                class="form-label">Enter Title</label>
+            <input name="listing[title]" 
+            type="text" class="form-control" 
+            placeholder="Enter title" 
+            required><!--this required key word is part of form validation by setting something required means its must to input that -->
+            <div class="valid-feedback">Title Looks good!</div>
+        </div>
+            
+            <!-- we made everthing object and then render it with help of js object in app .js -->
+            <div class="mb-3">
+            <label for="description" class="form-label" >Description about your Place</label>
+                <textarea name="listing[description]" class="form-control" type="text" required ></textarea>
+                <div class="invalid-feedback">Description should be small(40-50) words</div>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="image" class="form-label">Upload Image</label>
+                    <input name="listing[image]" type="file" class="form-control">
+                </div>
+            
+            <div class="row">
+                <div class="mb-3 col-md-4">
+                    <label for="price" class="form-label">Price\night</label>
+                        <input name="listing[price]"
+                        placeholder="Enter price" 
+                        class="form-control"  required> 
+                            <div class="invalid-feedback">Price should be valid</div>
+                </div>
+
+
+                    <div class="mb-3 col-md-8">
+                        <label for="country"  class="form-label">country</label>
+                            <input name="listing[country]" 
+                            placeholder="Enter Country"    
+                                type="text" 
+                                class="form-control" 
+                                required>
+                                <div class="invalid-feedback">Country should be valid</div>
+                        </div>
+            </div>
+
+
+            <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+                <input name="listing[location]"
+                placeholder="Enter location"
+                type="text"
+                    class="form-control"   
+                    required>
+                    <div class="invalid-feedback">location should be valid</div>
+            </div>
+            <input type="hidden" id="longitude" name="listing[geometry][coordinates][0]">
+    <input type="hidden" id="latitude" name="listing[geometry][coordinates][1]">
+            
+                <button class="btn btn-dark add-btn" >Add</button>
+            <br>
+            <br>
+        </form>
+
+
+    </div>
+
+
+</div>

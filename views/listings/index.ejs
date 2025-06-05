@@ -1,0 +1,165 @@
+<% layout("/layout/boiler")%> 
+<style>
+  span.listing-description{
+    visibility: hidden;
+  }
+
+</style>
+
+                                                                                                                                                                                                                
+<div id="filters">
+    <button id="prev"  class="scroll-btn"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+    <div class="flow">
+        <div class="filter" data-category="trending">
+            <div><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <p>Trending</p>
+        </div>
+
+        <div class="filter" data-category="rooms">
+            <div><i class="fa-solid fa-bed"></i></div>
+                <p>Rooms</p>
+        </div>
+
+        <div class="filter" data-category="castle">
+            <div><i class="fa-brands fa-fort-awesome"></i></div>
+                <p>castel</p>
+        </div>
+
+        <div class="filter" data-category="mountain">
+            <div><i class="fa-solid fa-mountain"></i></div>
+                <p>Mountain</p>
+        </div>
+    
+
+        <div class="filter" data-category="swimming">
+            <div><i class="fa-solid fa-person-swimming"></i></div>
+            <p>Swmming</p>
+        </div>
+
+        <div class="filter " data-category="farm">
+            <div><i class="fa-solid fa-cow"></i></div>
+            <p>Farm</p>
+        </div>
+
+        <div class="filter" data-category="artic">
+            <div><i class="fa-solid fa-snowflake"></i></div>
+            <p>Artic</p>
+        </div>
+
+        <div class="filter" data-category="camping">
+            <div> <i class="fa-solid fa-campground"></i></div>
+            <p>camping</p>
+        </div>
+
+        <div class="filter" data-category="beach">
+            <div> <i class="fa-solid fa-umbrella-beach"></i></div>
+            <p>Beach</p>
+        </div>
+
+        <div class="filter" data-category="historical"> 
+            <div> 
+                <i class="fa-solid fa-landmark-dome"></i></div>
+            <p>Historical </p>
+        </div>
+
+        <div class="filter" data-category="treehouse"> 
+            <div> 
+                <i class="fa fa-home" aria-hidden="true"></i>    
+            </div>
+            <p>TreeHouse </p>
+        </div>
+        
+        <div class="filter" data-category="forest"> 
+            <div> 
+                <i class="fa-solid fa-tree"></i>
+            </div>
+            <p>forest</p>
+        </div>
+        
+        <div class="filter" data-category="city"> 
+            <div> 
+<i class="fa-solid fa-city"></i>
+            </div>
+            <p> City</p>
+        </div>
+
+        <div class="filter" data-category="luxury"> 
+            <div> 
+                <i class="fa-solid fa-place-of-worship"></i>
+            </div>
+            <p>Luxury</p>
+        </div>
+
+        <div class="filter" data-category="boathouse"> 
+            <div> 
+                <i class="fa-solid fa-sailboat"></i>
+            </div>
+            <p>Boathouse</p>
+        </div>
+
+        <div class="filter" data-category="desert"> 
+            <div> 
+                <i class="fa-solid fa-sun"></i>
+            </div>
+            <p>Desert</p>
+        </div>
+
+
+        <div class="filter" data-category="cave"> 
+            <div> 
+                <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+            <p>cave</p>
+        </div>
+        <div class="filter" data-category="ski"> 
+            <div> 
+                <i class="fa-solid fa-person-skiing"></i>
+            </div>
+            <p>ski</p>
+        </div>
+       
+
+
+    </div>
+    <button id="next"  class="scroll-btn"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+    <div class="tax">
+        <div class="tax-toggle">
+            <div class="form-check-reverse form-switch">
+                <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+                <label class="form-check-label" for="flexSwitchCheckDefault"> Total with taxes</label>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 mt-3 "  >
+    <% for(let listing of allListings){ %> 
+        <!-- // as this will run our cards will be generating -->
+    <a class="listinglink" href="/listings/<%=listing._id%>">
+        <div class="card listing-card">
+        <img 
+        src="<%=listing.image.url%>" 
+        class="card-img-top" 
+        alt="Listing_Image" >
+        
+        <div class="card-body">
+            <p class="card-text">
+                <b id="listing-title"><%= listing.title %></b>  
+                <br>
+                <span  class="listing-location"><%=listing.location%>,</span>
+                <span class="listing-country">  <%=listing.country%></span>
+                <span class="listing-description" style="display:hiddden;">  <%=listing.description%></span>
+                
+                <br>
+                &#8377; <%= listing.price.toLocaleString("en-IN") %> /night
+                <i class="tax-info">+18% GST</i>
+                <br>
+            
+            </p>
+        </div>
+        </div>
+    </a>
+        <%  } %>
+</div>
+
+
